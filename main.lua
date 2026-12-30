@@ -427,6 +427,7 @@ do
     -- The uploaded Conan image is loaded from CONANHUB/conan_icon.jpg.
     -- Set CONAN.Icon.Url to a hosted raw-image URL if you prefer auto-download.
     CONAN.Icon = CONAN.Icon or {}
+    CONAN.Icon.Url = "https://raw.githubusercontent.com/conan-smart/conanhub/main/conan.jpg"
     local ICON_FILE = CONAN.Folder .. "/conan_icon.jpg"
     local cachedIconAsset = nil
 
